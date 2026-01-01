@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Summary</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="navigation.js"></script>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+
+        <div class="main">
+            <h1>Daily Summary</h1>
+            <form>
+                <label for="date">Date:</label>
+                <input type="date" id="date">
+                
+                <label for="item">Item:</label>
+                <select id="item">
+                    <option>000000001</option>
+                    <option>000000002</option>
+                    <option>000000003</option>
+                </select>
+                
+                <label for="load">Load:</label>
+                <input type="number" id="load">
+                
+                <label for="unload">Unload:</label>
+                <input type="number" id="unload">
+                
+                <label for="return">Return:</label>
+                <input type="number" id="return">
+                
+                <label for="free">Free:</label>
+                <input type="number" id="free">
+                
+                <label for="sale">Sale:</label>
+                <input type="number" id="sale">
+                
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+        <div class="navigation">
+            <ul>
+                <li>
+                    <button onclick="navigateTo('Dashboard')">
+                        <span class="icon">
+                            <ion-icon name="arrow-back-sharp"></ion-icon>
+                        </span>
+                        <span class="title">Back to Dashboard</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
